@@ -1,0 +1,105 @@
+:root {
+  --bg: #f5f9ff;
+  --surface: #ffffff;
+  --ink: #0d1628;
+  --muted: #4f5d75;
+  --brand: #0f7b6c;
+  --warn: #9c2d2d;
+  --ring: #d2dfef;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  background: radial-gradient(circle at 20% 0%, #e9f6f3 0, #f5f9ff 45%, #eef2ff 100%);
+  color: var(--ink);
+}
+
+.container {
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 24px;
+  display: grid;
+  gap: 16px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+}
+
+.hero .tag {
+  color: var(--brand);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--ring);
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.form-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+input, button {
+  width: 100%;
+  margin-top: 4px;
+  border-radius: 10px;
+  border: 1px solid #c4d2e4;
+  padding: 10px;
+  font: inherit;
+}
+
+button {
+  background: linear-gradient(95deg, #0f7b6c 0%, #2d8db0 100%);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.stats {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+}
+
+.stats article {
+  background: var(--surface);
+  border: 1px solid var(--ring);
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.stats h3 {
+  margin: 0;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border-bottom: 1px solid #e0e9f4;
+  text-align: left;
+  padding: 8px;
+  font-size: 0.92rem;
+}
+
+.error {
+  color: var(--warn);
+}
